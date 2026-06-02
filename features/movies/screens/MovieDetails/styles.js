@@ -1,19 +1,5 @@
 import { StyleSheet } from "react-native";
-
-const COLORS = {
-  background: "#f9fafb",
-  surface: "#ffffff",
-  textPrimary: "#111827",
-  textSecondary: "#6b7280",
-  chipBg: "#e5e7eb",
-  chipText: "#374151",
-  badgeStatusBg: "#d1fae5",
-  badgeStatusText: "#065f46",
-  badgeAdultBg: "#fee2e2",
-  badgeAdultText: "#991b1b",
-  badgeVideoBg: "#dbeafe",
-  badgeVideoText: "#1e40af",
-};
+import COLORS from "../../../../constants/colors";
 
 export default StyleSheet.create({
   container: {
